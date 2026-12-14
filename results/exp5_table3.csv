@@ -1,0 +1,7 @@
+model,policy,gap,gap_se,paper_gap,paper_gap_se,gap_verdict,update_units,paper_update_units,units_verdict,unresolved
+sign,dyadic_minimal,0.558941,0.089786,0.727900,0.087600,reproduced,1.082031,1.062000,reproduced,
+sign,fixed_refresh,0.470321,0.083433,0.692500,0.080900,partially reproduced,2.517578,2.416000,reproduced,
+sign,improvement_fixed_refresh_minus_dyadic,0.088620,0.063612,0.035500,0.059400,reproduced,,,,True
+ou,dyadic_minimal,0.455119,0.102674,0.337200,0.101500,reproduced,1.017578,1.018000,reproduced,
+ou,fixed_refresh,0.342001,0.095908,0.290300,0.094000,reproduced,1.576172,1.549000,reproduced,
+ou,improvement_fixed_refresh_minus_dyadic,0.113118,0.068926,0.046900,0.069700,reproduced,,,,True

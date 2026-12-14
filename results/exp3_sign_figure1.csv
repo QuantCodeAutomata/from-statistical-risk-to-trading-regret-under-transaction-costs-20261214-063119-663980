@@ -1,0 +1,9 @@
+model,policy,U,gap,ci_low,ci_high,paper_gap,verdict
+sign,dyadic_minimal,4.000000,0.476876,0.435388,0.518365,0.445000,reproduced
+sign,dyadic_minimal,16.000000,0.504476,0.445576,0.563377,0.475000,reproduced
+sign,dyadic_minimal,64.000000,0.556555,0.468505,0.644605,0.565000,reproduced
+sign,dyadic_minimal,256.000000,0.641817,0.514063,0.769571,0.620000,reproduced
+sign,poly_minimal,4.000000,0.496647,0.454404,0.538890,0.445000,partially reproduced
+sign,poly_minimal,16.000000,0.538484,0.478735,0.598233,0.475000,partially reproduced
+sign,poly_minimal,64.000000,0.581311,0.494631,0.667992,0.565000,reproduced
+sign,poly_minimal,256.000000,0.701767,0.580129,0.823405,0.590000,reproduced

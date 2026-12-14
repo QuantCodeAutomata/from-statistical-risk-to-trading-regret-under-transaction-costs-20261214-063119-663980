@@ -1,0 +1,9 @@
+model,check,max_abs
+sign,switch matching f(-h)-f(h)-2c,0.000000
+sign,reset compatibility (minimal reset),0.000000
+sign,corrector h-derivative at h*,0.000000
+sign,HJB residual off the band,0.000000
+ou,switch matching f(-h)-f(h)-2c,0.000000
+ou,reset compatibility (minimal reset),0.000000
+ou,corrector h-derivative at h*,0.000000
+ou,HJB residual off the band,0.000000

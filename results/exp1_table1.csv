@@ -1,0 +1,9 @@
+model,quantity,value,paper,abs_diff,verdict
+sign,h_star,0.241592,0.241592,-0.000000,reproduced
+sign,R_star,0.616817,0.616817,-0.000000,reproduced
+sign,kappa,0.039742,0.039742,0.000000,reproduced
+sign,kappa_dyadic,0.057336,0.057336,-0.000000,reproduced
+ou,h_star,0.432179,0.432179,0.000000,reproduced
+ou,R_star,0.468067,0.468067,0.000000,reproduced
+ou,kappa,0.020870,0.020870,0.000000,reproduced
+ou,kappa_dyadic,0.030110,0.030110,-0.000000,reproduced

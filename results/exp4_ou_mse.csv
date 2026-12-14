@@ -1,0 +1,2 @@
+model,mse,paper_mse,asymptotic_benchmark,verdict
+ou,0.007954,0.008369,0.007812,reproduced

@@ -1,0 +1,5 @@
+model,policy,rate,rate_se,paper_rate,rate_verdict,gap,gap_se,paper_gap,paper_gap_se,gap_verdict,update_units,paper_update_units,units_verdict
+ou,informed,0.466332,0.000841,0.466000,reproduced,,,,,,,,
+ou,dyadic_forced,0.464777,0.000838,0.464400,reproduced,0.397896,0.071845,0.411600,0.072400,reproduced,2.726562,2.702000,reproduced
+ou,dyadic_minimal,0.465020,0.000838,0.464600,reproduced,0.335873,0.070000,0.349500,0.071600,reproduced,1.032227,1.024000,reproduced
+ou,poly_minimal,0.464591,0.000838,0.464500,reproduced,0.445712,0.069460,0.385000,0.072900,reproduced,1.021484,1.015000,reproduced
